@@ -1,0 +1,27 @@
+# ── Core data & exchange ───────────────────────────────────────────
+ccxt>=4.3.0              # unified exchange API (Binance, Bitget, dll)
+pandas>=2.2.0           # dataframe & time series
+numpy>=1.26.0           # numerik
+
+# ── Scheduler ──────────────────────────────────────────────────────
+APScheduler>=3.10.0     # penjadwalan scan / tracking / regime
+
+# ── Telegram ───────────────────────────────────────────────────────
+python-telegram-bot>=21.0   # pengiriman sinyal ke Telegram
+
+# ── LLM providers ──────────────────────────────────────────────────
+anthropic>=0.34.0       # Claude (provider utama)
+openai>=1.40.0          # OpenAI + semua provider OpenAI-compatible (DeepSeek, MiniMax, Groq, dll)
+
+# ── Config & util ──────────────────────────────────────────────────
+pydantic>=2.7.0         # validasi config
+pydantic-settings>=2.3.0  # load .env -> settings
+python-dotenv>=1.0.0    # baca .env
+loguru>=0.7.0           # logging
+httpx>=0.27.0           # HTTP client (sentiment / fear&greed)
+
+# ── Database ───────────────────────────────────────────────────────
+SQLAlchemy>=2.0.0       # ORM (SQLite -> siap PostgreSQL)
+
+# ── Testing ────────────────────────────────────────────────────────
+pytest>=8.0.0
